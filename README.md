@@ -6,7 +6,7 @@ popufichas is the open source line of boards for learning electronics by [piruet
 
 ## Acerca de
 
-popufichas es la línea de placas para aprender electrónica de código abierto de [piruetas](https://piruetas.xyz), parte de la tesis popusintesintesis. Su sitio es una sección de popusintesintesis: <https://piruetas.xyz/popusintesintesis/#popufichas>, y se arma en [piruetasxyz/popusintesintesis](https://github.com/piruetasxyz/popusintesintesis).
+popufichas es la línea de placas para aprender electrónica de fuente abierta de [piruetas](https://piruetas.xyz), parte de la tesis popusintesintesis. Su sitio es una sección de popusintesintesis: <https://piruetas.xyz/popusintesintesis/#popufichas>, y se arma en [piruetasxyz/popusintesintesis](https://github.com/piruetasxyz/popusintesintesis).
 
 - `index.html`: redirige a esa sección.
 - `.github/workflows/publicar.yml`: publica la redirección.
